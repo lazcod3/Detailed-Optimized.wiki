@@ -1,1 +1,1 @@
-Welcome to the OptimiPack wiki!
+Welcome to the Detailed Optimized wiki!
